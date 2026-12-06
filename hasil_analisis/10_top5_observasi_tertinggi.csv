@@ -1,0 +1,6 @@
+station_record_id,observation_datetime,province,monitoring_station_name,ispu_calculated_index,ispu_category,pm25_concentration_ugm3,respiratory_health_risk_tier
+AQI_IDN_2026_01247,2026-06-24 01:34:11,Kalimantan Tengah,SPKU Ogan Ilir Indralaya,363,Berbahaya,312.9,Tier 4 - Severe Emergency Alert
+AQI_IDN_2026_00931,2026-09-01 21:53:47,Kalimantan Barat,SPKU Telanaipura Kota Jambi,358,Berbahaya,307.9,Tier 4 - Severe Emergency Alert
+AQI_IDN_2026_04458,2026-07-19 11:59:37,Riau,SPKU Dumai Barat Riau,351,Berbahaya,300.8,Tier 4 - Severe Emergency Alert
+AQI_IDN_2026_04592,2026-07-11 06:27:01,Kalimantan Barat,SPKU Untan Kota Pontianak,350,Berbahaya,300.1,Tier 4 - Severe Emergency Alert
+AQI_IDN_2026_05649,2026-07-01 17:35:04,Jambi,SPKU Tuah Karya Kota Pekanbaru,348,Berbahaya,298.1,Tier 4 - Severe Emergency Alert

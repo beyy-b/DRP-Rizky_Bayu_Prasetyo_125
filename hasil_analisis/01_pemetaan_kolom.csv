@@ -1,0 +1,27 @@
+kolom,peran,keterangan
+observation_datetime,Waktu,Tanggal dan jam observasi untuk analisis tren dan pertumbuhan
+station_record_id,Identitas,ID unik setiap rekaman observasi stasiun
+monitoring_station_name,Identitas,Nama stasiun pemantauan kualitas udara (SPKU)
+province,Kategori,Provinsi lokasi stasiun pemantauan
+region_type,Kategori,"Klasifikasi jenis kawasan (Jabodetabek, Karhutla, Industri, dll.)"
+ispu_category,Kategori,"Kategori mutu udara ISPU (Baik, Sedang, Tidak Sehat, Sangat Tidak Sehat, Berbahaya)"
+respiratory_health_risk_tier,Kategori,Tingkat risiko kesehatan pernapasan (Tier 1 - Tier 4)
+wildfire_smoke_plume_flag,Kategori,Penanda indikasi kabut asap karhutla (True/False)
+cot_atmospheric_health_rationale,Kategori,Catatan deskriptif rasional atmosfer dan kesehatan
+ispu_calculated_index,Angka,Nilai indeks ISPU hasil perhitungan
+pm25_concentration_ugm3,Angka,Konsentrasi partikulat halus PM2.5 (ug/m3)
+pm10_concentration_ugm3,Angka,Konsentrasi partikulat PM10 (ug/m3)
+sulfur_dioxide_so2_ugm3,Angka,Konsentrasi gas SO2 (ug/m3)
+nitrogen_dioxide_no2_ugm3,Angka,Konsentrasi gas NO2 (ug/m3)
+carbon_monoxide_co_ugm3,Angka,Konsentrasi gas CO (ug/m3)
+ozone_o3_ugm3,Angka,Konsentrasi gas O3 (ug/m3)
+ambient_temperature_celsius,Angka,Suhu udara ambien (Celsius)
+relative_humidity_pct,Angka,Kelembapan udara relatif (%)
+wind_speed_kmh,Angka,Kecepatan angin (km/jam)
+rainfall_intensity_mm,Angka,Intensitas curah hujan (mm/jam)
+who_aqg_exceedance_factor,Angka,Faktor pelampauan baku mutu harian WHO
+particulate_ratio_pm25_to_pm10,Angka,Rasio PM2.5 terhadap PM10
+combustion_signature_index,Angka,Indeks jejak pembakaran
+atmospheric_stagnation_index,Angka,Indeks stagnasi atmosferik
+projected_ispa_clinic_burden_score,Angka,Skor proyeksi beban kunjungan faskes ISPA (skala 0-10)
+confidence_score,Angka,Skor tingkat kepercayaan data observasi

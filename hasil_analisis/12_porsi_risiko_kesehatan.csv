@@ -1,0 +1,5 @@
+respiratory_health_risk_tier,porsi_persen,jumlah_observasi
+Tier 2 - Moderate Sensitive Alert,46.06,4606
+Tier 3 - High Population Hazard,40.03,4003
+Tier 1 - Low Background Risk,9.41,941
+Tier 4 - Severe Emergency Alert,4.5,450

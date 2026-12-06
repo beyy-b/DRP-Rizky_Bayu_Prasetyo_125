@@ -1,0 +1,7 @@
+kpi,nilai,satuan,rumus
+Total Observasi Unik,10000,rekaman,nunique(station_record_id)
+Jumlah Stasiun & Provinsi,42 stasiun / 23 provinsi,lokasi,"nunique(monitoring_station_name, province)"
+Rata-rata Indeks ISPU,99.8,indeks,mean(ispu_calculated_index)
+Rata-rata Konsentrasi PM2.5,58.65,ug/m3,mean(pm25_concentration_ugm3)
+Rasio Udara Tidak Sehat ke Atas,43.52,%,jumlah(Tidak Sehat/Sangat Tidak Sehat/Berbahaya) / total_observasi
+Rata-rata Proyeksi Beban Faskes ISPA,4.38,skor (0-10),mean(projected_ispa_clinic_burden_score)
